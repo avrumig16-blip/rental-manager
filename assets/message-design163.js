@@ -1,0 +1,2 @@
+/* Both views use the same escaped text and table renderer as the outgoing mail. */
+(function(){'use strict';const h=React.createElement;MR4UMessages135.Body=function({text='',incoming=false}){return h('div',{className:'m135-paper'+(incoming?' incoming':'')},h('div',{className:'m135-paper-brand'},h('img',{className:'m135-monogram b154-mark',src:'assets/workspace-brand72.svg?v=154',alt:'','aria-hidden':true}),h('b',null,'ManageRent4U')),h('div',{className:'m135-paper-text',dangerouslySetInnerHTML:{__html:MR4UMessageBody163.render(text)}}))}})();
