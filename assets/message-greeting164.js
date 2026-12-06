@@ -1,3 +1,0 @@
-(function(root,f){if(typeof module==='object'&&module.exports)module.exports=f(require('./message-format150'));else root.MR4UGreeting164=f(root.MR4UFormat150)})(typeof window==='undefined'?globalThis:window,function(F){'use strict';
-function body(raw,contact,subject=''){const m=F.read(raw),name=String(contact?.name||'').replace(/[\r\n]+/g,' ').trim();let result=raw;if(name&&!/^(?:dear|hello|hi|hey|beste|geachte|dag|bonjour|bonsoir|cher|chère|madame|monsieur)\b/i.test(m.text.trim())){const greeting=({nl:'Beste',fr:'Bonjour'})[contact.communication_language]||'Dear',next=greeting+' '+name+',\n\n'+m.text;result=F.pack(F.change(m,next))}return result}
-return {body};});
