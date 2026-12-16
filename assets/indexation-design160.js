@@ -1,0 +1,6 @@
+/* Visual adapters retain the original PDF/send callbacks and disabled states. */
+(function(){'use strict';const h=React.createElement,children=n=>React.Children.toArray(n?.props?.children),ic=(name,size=17)=>h(StudioIcon,{name,size});
+function Actions({tree}){const buttons=children(tree).filter(n=>n.type==='button'),[send,preview,letter,pkg]=buttons;if(buttons.length!==4)return tree;const clone=(n,name,label,props={})=>React.cloneElement(n,{...props,type:'button'},ic(name),label||n.props.children);return h('div',{className:'i160-actions'},clone(preview,'eye','Preview'),h('details',{className:'i160-download'},h('summary',{'aria-label':'Download indexation documents','aria-disabled':!!letter.props.disabled},ic('download'),'Download',ic('chevronDown',13)),h('div',{className:'i160-download-menu'},clone(letter,'file','Formal letter PDF'),clone(pkg,'file','Full PDF package'))),clone(send,'send',null,{className:'primary index-send-btn'}))}
+function History({tree}){if(!tree)return null;return React.cloneElement(tree,{},...children(tree).map(n=>n.type==='header'?React.cloneElement(n,{},...children(n).map(x=>x.type==='h3'?React.cloneElement(x,{},h('span',{className:'i158-card-title'},ic('file',22),x.props.children)):x)):n))}
+window.MR4UIndexation160={Actions,History};
+})();
