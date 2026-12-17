@@ -1,0 +1,1 @@
+Google Maps, Waze and WhatsApp icon paths: Simple Icons 15.0.0, CC0-1.0 (see navigation-icons193-LICENSE.md). Logos belong to their respective brand owners. Icons are rendered at 72px and displayed at 24px in HTML email. Phone handset: original vector outline for this project.
