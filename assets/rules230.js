@@ -1,5 +1,0 @@
-(function(root,f){if(typeof module==='object')module.exports=f();else root.Rules230=f()})(globalThis,function(){
- const events=['Visit attendance','Missed payment promise','Invoice missing','Quotation missing','Approval pending','Contract deadline','Failed communication','Appointment','Viewing feedback','Rent overdue','Request invoice','Unanswered invitation'];
- const rule=i=>({id:'rule'+i,name:events[i],event:events[i],category:['Jobs','Rent','Jobs','Approvals','Approvals','Contracts','Communications','Jobs','Viewings','Rent','Jobs','Communications'][i],external:i>=7,enabled:false,role:i===9?'Tenant':i===8?'Viewer':i===10?'Contractor':i>=7?'Participant':'Manager',staff:'',property:'',offset:[1,1,3,3,0,0,0,-1,1,3,3,1][i],time:'08:00',days:[1,2,3,4,5,6,0],start:'08:00',end:'20:00',channel:'Email',mode:'Review',template:['Please confirm your appointment.','Please let us know your feedback.','Please review your outstanding rent balance.','Please send the outstanding invoice.','Please confirm your availability.'][i-7]||'',repeat:0,max:1,escalate:'',stop:'Stop on resolution, cancellation, snooze or change of recipient or event.'});
- return {events,rule}
-})
